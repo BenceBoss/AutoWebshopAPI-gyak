@@ -17,6 +17,12 @@ namespace AutoWebshopAPI.Controllers
             AutoShopContext context= new AutoShopContext();
             return Ok(context.Alkatreszs.ToList());
         }
+        [HttpGet("kategoria")]
+        public IActionResult GetKategoria()
+        {
+            AutoShopContext context = new AutoShopContext();
+            return Ok(context.Kategoria.ToList());
+        }
 
         // GET api/<AutoWebshopAPI>/5
         [HttpGet("{id}")]

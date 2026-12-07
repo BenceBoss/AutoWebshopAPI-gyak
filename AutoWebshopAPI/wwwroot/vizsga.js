@@ -17,6 +17,20 @@
                 body.appendChild(sor);
             });
         });
+    fetch("api/alkatresz/kategoria")
+        .then(r => r.json())
+        .then(adatok => {
+            let body2 = document.getElementById("tb_adatok2");
+            body2.innerHTML = "";
+            adatok.forEach(elem => {
+                let sor = document.createElement("tr");
+                sor.innerHTML = `
+                    <td>${elem.kategoriaId}</td>
+                    <td>${elem.nev}</td>
+                `;
+                body2.appendChild(sor);
+            });
+        });
 };
 function hozzaad() {
     fetch("api/alkatresz", {
@@ -28,8 +42,8 @@ function hozzaad() {
             cikkszam: document.getElementById("txtCikkszam").value,
             nev: document.getElementById("txtNev").value,
             gyarto: document.getElementById("txtGyarto").value,
-            ar: document.getElementById("txtAr").value,
-            kategoriaFk: document.getElementById("txtKat").value
+            ar: parseInt(document.getElementById("txtAr").value),
+            kategoriaFk: parseInt(document.getElementById("txtKat").value)
         })
     }).then(x => {
         if (x.ok) {
