@@ -1,0 +1,6 @@
+@AutoWebshopAPI_HostAddress = http://localhost:5182
+
+GET {{AutoWebshopAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

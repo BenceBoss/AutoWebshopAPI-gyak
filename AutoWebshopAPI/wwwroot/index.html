@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Autóalkatrész Webáruház</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Autóalkatrész Katalógus</h1>
+        <div class="box">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Cikkszám</th>
+                        <th>Név</th>
+                        <th>Gyártó</th>
+                        <th>Ár (Ft)</th>
+                        <th>Kat. ID</th>
+                    </tr>
+                </thead>
+                <tbody id="tb_adatok"></tbody>
+            </table>
+        </div>
+
+        <div class="box">
+            <h2>Új alkatrész felvétele / Törlés</h2>
+            <div>
+                <input type="text" id="txtCikkszam" placeholder="Cikkszám">
+                <input type="text" id="txtNev" placeholder="Megnevezés">
+                <input type="text" id="txtGyarto" placeholder="Gyártó">
+                <input type="number" id="txtAr" placeholder="Ár">
+                <input type="number" id="txtKat" placeholder="Kategória ID (1-4)">
+                <button id="addButton">Hozzáadás</button>
+            </div>
+            <div style="margin-top: 10px;">
+                <input type="number" id="txtDeleteId" placeholder="Törlendő ID">
+                <button id="delButton">Törlés</button>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>EUR Árfolyam és Budapesti Időjárás</h2>
+            <p id="kulsoApi1"></p>
+            <p id="kulsoApi2"></p>
+        </div>
+    </div>
+    <script src="vizsga.js"></script>
+</body>
+</html>

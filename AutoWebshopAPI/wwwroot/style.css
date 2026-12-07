@@ -1,0 +1,63 @@
+﻿body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #000;
+    margin: 0;
+    padding: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+th {
+    background-color: #808080;
+    color: white;
+}
+input[type="text"], input[type="number"] {
+    width: 150px;
+    padding: 6px;
+    margin: 4px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#delButton, #addButton{
+    background-color:cornflowerblue;
+    color:white;
+    border: 1px solid white;
+    border-radius:5%;
+    height:30px;
+}
+#delButton:hover, #addButton:hover {
+    background-color: dodgerblue;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5%;
+    height: 30px;
+}
+.box {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+p{
+    background-color: cornflowerblue;
+    color: white;
+    font-weight:bold;
+    border: 1px solid black;
+    width: 50%;
+}
